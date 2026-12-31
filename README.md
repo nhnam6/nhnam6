@@ -11,7 +11,7 @@ Senior Backend Engineer / Tech Lead in Vietnam. Mostly Go and Python, plus the i
 
 ### Stack
 
-|---|---|
+| | |
 | **Backend** | Go (Gin, GORM), Python (Django, DRF, Channels, Celery, FastAPI) |
 | **Data** | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Looker |
 | **Async** | AWS SQS, Celery, outbox pattern, WebSockets |
