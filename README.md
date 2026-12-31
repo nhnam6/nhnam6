@@ -11,7 +11,6 @@ Senior Backend Engineer / Tech Lead in Vietnam. Mostly Go and Python, plus the i
 
 ### Stack
 
-| | |
 |---|---|
 | **Backend** | Go (Gin, GORM), Python (Django, DRF, Channels, Celery, FastAPI) |
 | **Data** | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Looker |
@@ -32,10 +31,6 @@ Most of this is in private company repos.
 | **SaaS website & marketing builder** | Pages, Forms and ad audience sync APIs, plus a custom domain service (API, worker, Caddy) | FastAPI, MongoDB, Redis, AWS |
 | **Live streaming & media platform** | Lead engineer (~1.3k commits, about half the codebase): realtime chat, media processing, web/mobile/admin frontends, EKS setup | Django, Channels, Celery, Terraform, EKS |
 | **B2B invoice platform** | Received invoice and supplier upload services, SQS consumers, outbox to messenger, PDF processing | Python, Go, React, AWS |
-
----
-
-*"Build simple systems that scale well."*
 
 ---
 
