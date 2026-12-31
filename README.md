@@ -1,50 +1,41 @@
-# Hi there, it's Jake (Nam)
+# Hi, I'm Jake (Nam)
 
-## About Me
-- Based in Vietnam
-- Senior Backend Engineer / Tech Lead
-- Focus on high-performance systems, fintech & crypto
-- Interested in distributed systems, security, and system design
-- Exploring AI/ML & LLM applications in real-world products
+Senior Backend Engineer / Tech Lead in Vietnam. Mostly Go and Python, plus the infra to run them.
 
----
-
-## Tech Stack
-
-### Backend
-- Python (Django, FastAPI)
-- Golang (Gin, GORM)
-
-### Databases
-- PostgreSQL, MySQL
-- MongoDB
-- Redis, Elasticsearch
-
-### Messaging & Streaming
-- Kafka, RabbitMQ, NATS, AWS SQS
-
-### Cloud & DevOps
-- AWS (EKS, RDS, S3, Lambda)
-- Docker, Kubernetes
-- Terraform, GitHub Actions
-
-### Observability
-- Prometheus, Grafana, OpenTelemetry
+- Currently building an event and entertainment platform: Go services on a shared core, Postgres to BigQuery for analytics
+- Previously worked on crypto on/off-ramp payments and B2B invoicing
+- Use Claude Code day to day; most of my repos have an `AGENTS.md`
+- Happy to talk about system design, async backends, and getting products into production
 
 ---
 
-## What I Do
-- Design scalable backend systems (multi-tenant, high throughput)
-- Build real-time & async processing systems
-- Work on fintech, trading & payment platforms
-- Optimize performance & reliability
-- Lead teams and drive system architecture decisions
+### Stack
+
+| | |
+|---|---|
+| **Backend** | Go (Gin, GORM), Python (Django, DRF, Channels, Celery, FastAPI) |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Looker |
+| **Async** | AWS SQS, Celery, outbox pattern, WebSockets |
+| **Infra** | AWS (EKS, RDS, S3, Lambda), GCP, Cloudflare, Terraform, Helm, Kubernetes |
+| **Monitoring** | Prometheus, Grafana, CloudWatch |
 
 ---
 
-## Contact
-- Open for interesting backend/system design projects
-- Always happy to discuss tech, architecture, and ideas
+### Selected work
+
+Most of this is in private company repos.
+
+| Project | What I did | Stack |
+|---|---|---|
+| **Event & gamification platform** | Started it from zero: shared Go core, event hub, user hub, gift codes, H5 games, inbound webhooks, farming detection, and CDC from Postgres to BigQuery and Looker | Go, Postgres, GCP, Helm |
+| **Crypto on/off-ramp payments** | Main backend contributor (~2.9k commits): user API, admin API, messaging service, background workers | Go, GORM, Redis, React |
+| **SaaS website & marketing builder** | Pages, Forms and ad audience sync APIs, plus a custom domain service (API, worker, Caddy) | FastAPI, MongoDB, Redis, AWS |
+| **Live streaming & media platform** | Lead engineer (~1.3k commits, about half the codebase): realtime chat, media processing, web/mobile/admin frontends, EKS setup | Django, Channels, Celery, Terraform, EKS |
+| **B2B invoice platform** | Received invoice and supplier upload services, SQS consumers, outbox to messenger, PDF processing | Python, Go, React, AWS |
+
+---
+
+*"Build simple systems that scale well."*
 
 ---
 
